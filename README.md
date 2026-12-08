@@ -5,7 +5,6 @@ This repository contains all author-generated code used to produce every number,
 (PLOS ONE revision). Running `00_run_all.R` regenerates all results from the raw STEPS file.
 
 Repository: `https://github.com/Mutasha1/zambia-hypertension-steps2017-spatial-multilevel`  
-Archived version (DOI): `[Zenodo DOI to be inserted after the first release]`
 
 ## Repository layout
 
