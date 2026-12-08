@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "R code for: Spatial analysis and multilevel determinants of hypertension in Zambia: analysis of the 2017 WHO STEPS survey"
+type: software
+license: MIT
+authors:
+  - family-names: Mutasha
+    given-names: Samuel
+    orcid: "https://orcid.org/0009-0009-5480-5553"
+  - family-names: Davies
+    given-names: Simkoko
+    orcid: "https://orcid.org/0009-0004-5987-1959"
+  - family-names: Nkandu
+    given-names: Chand
+    orcid: "https://orcid.org/0009-0002-9961-3087"
+repository-code: "https://github.com/Mutasha1/zambia-hypertension-steps2017-spatial-multilevel"

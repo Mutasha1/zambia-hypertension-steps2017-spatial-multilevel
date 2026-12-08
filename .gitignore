@@ -1,0 +1,7 @@
+# Restricted WHO STEPS microdata and any individual-level records must never be committed
+Raw_data/
+*.dta
+*.rds
+.Rhistory
+.RData
+.DS_Store

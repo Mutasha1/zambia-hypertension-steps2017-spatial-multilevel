@@ -1,0 +1,67 @@
+PARTICIPANT FLOW
+  records in dataset               : 4302
+  no classifiable BP (excluded)    : 154
+  descriptive analysis             : 4148 (888 hypertensive)
+  spatial analysis                 : 4141 (excluded: missing GPS 7)
+  multilevel analysis              : 3129 participants, 344 PSUs
+
+PREVALENCE (WHO definition, complex survey design)
+  overall: 19.8% (95% CI 18.3-21.4)
+  Central        16.1% (12.4-20.5)  n = 335
+  Copperbelt     17.8% (14.3-22.1)  n = 626
+  Eastern        18.1% (14.7-22.1)  n = 532
+  Luapula        18.5% (15.0-22.5)  n = 424
+  Lusaka         26.6% (22.5-31.1)  n = 591
+  Muchinga       23.2% (18.2-29.2)  n = 306
+  North-Western  16.6% (12.0-22.5)  n = 280
+  Northern       20.3% (14.8-27.3)  n = 231
+  Southern       22.4% (18.7-26.5)  n = 550
+  Western        10.9% (6.4-18.1)  n = 273
+
+ALTERNATIVE BP DEFINITIONS (S1 Table)
+                                                                                           Definition
+                            Primary: mean of readings 2 and 3, or on treatment (WHO STEPS convention)
+                                                          Mean of all three readings, or on treatment
+ Mean of readings 1 and 2, or on treatment; missing BP classed as non-hypertensive (first submission)
+    n n_hypertensive       Prevalence
+ 4148            888 19.8 (18.3–21.4)
+ 4134            970 22.0 (20.4–23.8)
+ 4302           1101 24.3 (22.5–26.2)
+
+MULTILEVEL MODELS
+        N    logLik      AIC      BIC    Var    ICC    MOR singular
+Null 3129 -1346.026 2696.052 2708.149 0.1769 0.0510 1.4936        0
+I    3129 -1228.534 2517.067 2698.521 0.1378 0.0402 1.4249        0
+II   3129 -1331.776 2687.552 2760.133 0.1243 0.0364 1.3998        0
+Full 3129 -1222.018 2524.035 2765.974 0.1197 0.0351 1.3910        0
+  LRT null vs full: chi2(38) = 248.0, p = 1.22e-32
+
+SINGLE-LEVEL SENSITIVITY MODEL
+  logLik = -1403.19; AIC = 2884.4; BIC = 3120.3; McFadden R2 = 0.141; LR chi2(38) = 462.0, p = 2.88e-74
+
+SPATIAL
+  individual-level Moran's I (k = 8, n = 4141): I = 0.0148, E[I] = -0.00024, z = 2.05, one-sided p = 0.0204; 278 disconnected components
+  PSU-level Moran's I (k = 5, 340 PSUs): I = 0.0800, z = 2.64, one-sided p = 0.0042
+  PSU-level Moran's I (k = 10, 340 PSUs): I = 0.0755, z = 3.51, one-sided p = 0.0002
+  LISA, respondent level: High-High (hot spot) = 85; High-Low = 0; Low-High = 245; Low-Low (cold spot) = 0; Not significant = 3811
+  LISA, PSU level       : High-High (hot spot) = 12; High-Low = 1; Low-High = 5; Low-Low (cold spot) = 6; Not significant = 316
+
+MARITAL STATUS (S3 Table)
+                            Model         Category or.Estimate lo.Estimate
+                            Crude           Single       0.625       0.458
+                            Crude Formerly married       1.468       1.127
+                 Adjusted for age           Single       1.052       0.729
+                 Adjusted for age Formerly married       1.131       0.879
+         Adjusted for age and sex           Single       1.045       0.724
+         Adjusted for age and sex Formerly married       1.214       0.925
+ Fully adjusted (survey logistic)           Single       1.185       0.803
+ Fully adjusted (survey logistic) Formerly married       1.271       0.956
+ hi.Estimate p.Pr...t..
+       0.853    0.00324
+       1.912    0.00473
+       1.517    0.78633
+       1.455    0.33859
+       1.510    0.81423
+       1.593    0.16220
+       1.751    0.39286
+       1.689    0.09990

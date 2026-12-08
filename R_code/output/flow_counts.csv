@@ -1,0 +1,8 @@
+"stage","n"
+"Records in STEPS dataset",4302
+"No classifiable BP status (excluded)",154
+"Descriptive analysis",4148
+"Missing GPS coordinates (excluded from spatial)",7
+"Spatial analysis (Moran's I)",4141
+"Excluded from multilevel (sum, see log)",1019
+"Multilevel analysis",3129

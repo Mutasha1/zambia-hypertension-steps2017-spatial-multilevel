@@ -1,0 +1,1424 @@
+{
+  "flow": {
+    "A_records": 4302,
+    "B_no_valid_bp": 154,
+    "B_missing_bp_not_treated_breakdown": {
+      "step2_not_done": 110,
+      "incomplete_or_invalid_readings": 44
+    },
+    "B_descriptive": 4148,
+    "B_on_treatment_without_valid_bp": 13,
+    "C_missing_gps": 7,
+    "C_spatial": 4141,
+    "D_sequential_exclusions": {
+      "pregnant (BMI and waist not valid)": 174,
+      "missing: age_grp": 0,
+      "missing: sex_f": 0,
+      "missing: edu_f": 2,
+      "missing: marital_f": 7,
+      "missing: occ_f": 5,
+      "missing: alc_f": 0,
+      "missing: smk_f": 0,
+      "missing: oil_f": 119,
+      "missing: pa_f": 0,
+      "missing: salt_f": 10,
+      "missing: chol_f": 393,
+      "missing: bmi_f": 11,
+      "missing: dm_f": 107,
+      "missing: fv_f": 0,
+      "missing: waist": 191,
+      "missing: resid_f": 0,
+      "missing: prov_f": 0
+    },
+    "D_multilevel": 3129,
+    "missing_by_variable_in_descriptive_sample": {
+      "age_grp": 0,
+      "sex_f": 0,
+      "edu_f": 2,
+      "marital_f": 7,
+      "occ_f": 5,
+      "alc_f": 0,
+      "smk_f": 0,
+      "oil_f": 126,
+      "pa_f": 0,
+      "salt_f": 12,
+      "chol_f": 494,
+      "bmi_f": 191,
+      "dm_f": 609,
+      "fv_f": 0,
+      "waist": 413,
+      "resid_f": 0,
+      "prov_f": 0
+    }
+  },
+  "prevalence_overall": {
+    "est": 19.81,
+    "lo": 18.32,
+    "hi": 21.39
+  },
+  "n_descriptive": 4148,
+  "n_hypertensive_unweighted": 888,
+  "table1_pvalues": {
+    "age_grp": 2.775798835197e-39,
+    "sex_f": 0.0521986164624051,
+    "edu_f": 0.048510142163682,
+    "marital_f": 8.96546772153766e-07,
+    "occ_f": 0.000174713306502666,
+    "alc_f": 0.502383770236468,
+    "smk_f": 0.969227242997194,
+    "oil_f": 0.17919200355599,
+    "pa_f": 0.0319038006803608,
+    "salt_f": 0.0362914113768074,
+    "chol_f": 4.73229653891994e-09,
+    "bmi_f": 1.03472104914615e-19,
+    "waist": 6.05534747736743e-21,
+    "dm_f": 1.83128813015816e-09,
+    "fv_f": 0.686485824314729,
+    "resid_f": 0.0155810736798377,
+    "prov_f": 6.916349691549e-05
+  },
+  "province_prevalence": {
+    "Central": {
+      "est": 16.055244,
+      "lo": 12.390645,
+      "hi": 20.549449,
+      "n": 335,
+      "n_htn": 60
+    },
+    "Copperbelt": {
+      "est": 17.827591,
+      "lo": 14.265461,
+      "hi": 22.05043,
+      "n": 626,
+      "n_htn": 125
+    },
+    "Eastern": {
+      "est": 18.085727,
+      "lo": 14.680577,
+      "hi": 22.076333,
+      "n": 532,
+      "n_htn": 106
+    },
+    "Luapula": {
+      "est": 18.464807,
+      "lo": 15.048087,
+      "hi": 22.452272,
+      "n": 424,
+      "n_htn": 84
+    },
+    "Lusaka": {
+      "est": 26.562013,
+      "lo": 22.507971,
+      "hi": 31.053637,
+      "n": 591,
+      "n_htn": 165
+    },
+    "Muchinga": {
+      "est": 23.231488,
+      "lo": 18.175561,
+      "hi": 29.192072,
+      "n": 306,
+      "n_htn": 81
+    },
+    "North-Western": {
+      "est": 16.623242,
+      "lo": 12.042166,
+      "hi": 22.501227,
+      "n": 280,
+      "n_htn": 52
+    },
+    "Northern": {
+      "est": 20.349313,
+      "lo": 14.819403,
+      "hi": 27.281824,
+      "n": 231,
+      "n_htn": 42
+    },
+    "Southern": {
+      "est": 22.357809,
+      "lo": 18.695176,
+      "hi": 26.504088,
+      "n": 550,
+      "n_htn": 140
+    },
+    "Western": {
+      "est": 10.940119,
+      "lo": 6.404647,
+      "hi": 18.067403,
+      "n": 273,
+      "n_htn": 33
+    }
+  },
+  "alt_definitions": [
+    {
+      "Definition": "Primary: mean of readings 2 and 3, or on treatment (WHO STEPS convention)",
+      "n": 4148,
+      "n_hypertensive": 888,
+      "Prevalence": "19.8 (18.3–21.4)"
+    },
+    {
+      "Definition": "Mean of all three readings, or on treatment",
+      "n": 4134,
+      "n_hypertensive": 970,
+      "Prevalence": "22.0 (20.4–23.8)"
+    },
+    {
+      "Definition": "Mean of readings 1 and 2, or on treatment; missing BP classed as non-hypertensive (first submission)",
+      "n": 4302,
+      "n_hypertensive": 1101,
+      "Prevalence": "24.3 (22.5–26.2)"
+    }
+  ],
+  "weighted_distribution": {
+    "sex": {
+      "Men": 49.03,
+      "Women": 50.97
+    },
+    "age": {
+      "18–29": 47.17,
+      "30–44": 33.72,
+      "45–59": 14.44,
+      "60–69": 4.67
+    },
+    "resid": {
+      "Rural": 51.14,
+      "Urban": 48.86
+    }
+  },
+  "province_share_of_hypertensives": {
+    "Central": 6.3,
+    "Copperbelt": 20.4,
+    "Eastern": 12.3,
+    "Luapula": 6.8,
+    "Lusaka": 22.7,
+    "Muchinga": 6.2,
+    "Northern": 5.5,
+    "North-Western": 2.9,
+    "Southern": 13.9,
+    "Western": 3
+  },
+  "cascade": {
+    "n_hypertensive": 888,
+    "aware": {
+      "est": 37.7324117933087,
+      "lo": 33.6377987212168,
+      "hi": 42.0099262219721
+    },
+    "treated": {
+      "est": 22.9955876801265,
+      "lo": 19.3988535311363,
+      "hi": 27.0355074726606
+    },
+    "controlled": {
+      "est": 9.48501215851051,
+      "lo": 7.45003608114814,
+      "hi": 12.0037473185512
+    },
+    "treated_among_aware": {
+      "est": 60.9438585709874,
+      "lo": 53.4271599719161,
+      "hi": 67.9745880122577
+    },
+    "controlled_among_treated": {
+      "est": 41.247095888746,
+      "lo": 33.3920112490384,
+      "hi": 49.5747123216329
+    }
+  },
+  "n_multilevel": 3129,
+  "n_psu_multilevel": 344,
+  "glmm_fit": {
+    "Full": {
+      "N": 3129,
+      "logLik": -1222.0175857328,
+      "AIC": 2524.03517146559,
+      "BIC": 2765.97392121235,
+      "Var": 0.11970663834095,
+      "ICC": 0.0351089641214757,
+      "MOR": 1.39100568302814,
+      "singular": 0
+    },
+    "I": {
+      "N": 3129,
+      "logLik": -1228.53351434908,
+      "AIC": 2517.06702869816,
+      "BIC": 2698.52109100823,
+      "Var": 0.137805015600378,
+      "ICC": 0.0402036628342605,
+      "MOR": 1.42489411143821,
+      "singular": 0
+    },
+    "II": {
+      "N": 3129,
+      "logLik": -1331.77577269125,
+      "AIC": 2687.55154538251,
+      "BIC": 2760.13317030653,
+      "Var": 0.124315862217711,
+      "ICC": 0.036411588352146,
+      "MOR": 1.39978789423006,
+      "singular": 0
+    },
+    "Null": {
+      "N": 3129,
+      "logLik": -1346.02589109154,
+      "AIC": 2696.05178218307,
+      "BIC": 2708.14871967041,
+      "Var": 0.176896993353817,
+      "ICC": 0.0510265295948477,
+      "MOR": 1.49360168606118,
+      "singular": 0
+    }
+  },
+  "lrt_null_vs_full": {
+    "chisq": 248.016610717478,
+    "df": 38,
+    "p": 1.22202690490675e-32
+  },
+  "glmm_full_or": {
+    "(Intercept)": {
+      "or": 0.143,
+      "lo": 0.0659,
+      "hi": 0.3103,
+      "p": 0
+    },
+    "age_grp30–44": {
+      "or": 1.6266,
+      "lo": 1.2479,
+      "hi": 2.1202,
+      "p": 0.0003
+    },
+    "age_grp45–59": {
+      "or": 2.2816,
+      "lo": 1.6559,
+      "hi": 3.1438,
+      "p": 0
+    },
+    "age_grp60–69": {
+      "or": 4.7843,
+      "lo": 3.1149,
+      "hi": 7.3483,
+      "p": 0
+    },
+    "alc_fYes": {
+      "or": 0.9501,
+      "lo": 0.7387,
+      "hi": 1.222,
+      "p": 0.6901
+    },
+    "bmi_fObese": {
+      "or": 1.5784,
+      "lo": 1.0178,
+      "hi": 2.4479,
+      "p": 0.0415
+    },
+    "bmi_fOverweight": {
+      "or": 1.427,
+      "lo": 1.0696,
+      "hi": 1.9037,
+      "p": 0.0156
+    },
+    "bmi_fUnderweight": {
+      "or": 0.9894,
+      "lo": 0.6398,
+      "hi": 1.5301,
+      "p": 0.9618
+    },
+    "chol_fYes": {
+      "or": 1.4885,
+      "lo": 1.051,
+      "hi": 2.1081,
+      "p": 0.0251
+    },
+    "dm_fDiabetes (HbA1c ≥7%)": {
+      "or": 2.0962,
+      "lo": 1.4908,
+      "hi": 2.9476,
+      "p": 0
+    },
+    "edu_fNo primary": {
+      "or": 0.9173,
+      "lo": 0.6054,
+      "hi": 1.39,
+      "p": 0.684
+    },
+    "edu_fPrimary": {
+      "or": 0.8079,
+      "lo": 0.5372,
+      "hi": 1.2149,
+      "p": 0.3055
+    },
+    "edu_fSecondary": {
+      "or": 0.9238,
+      "lo": 0.638,
+      "hi": 1.3376,
+      "p": 0.6747
+    },
+    "fv_f<5 servings/day": {
+      "or": 0.8054,
+      "lo": 0.5643,
+      "hi": 1.1496,
+      "p": 0.2332
+    },
+    "fv_fNot reported": {
+      "or": 0.9577,
+      "lo": 0.6449,
+      "hi": 1.4222,
+      "p": 0.8303
+    },
+    "marital_fFormerly married": {
+      "or": 1.2622,
+      "lo": 0.9333,
+      "hi": 1.707,
+      "p": 0.1306
+    },
+    "marital_fSingle": {
+      "or": 1.1683,
+      "lo": 0.8723,
+      "hi": 1.5648,
+      "p": 0.2967
+    },
+    "occ_fStudent/homemaker": {
+      "or": 0.9005,
+      "lo": 0.6429,
+      "hi": 1.2614,
+      "p": 0.5423
+    },
+    "occ_fUnemployed": {
+      "or": 1.1287,
+      "lo": 0.8856,
+      "hi": 1.4385,
+      "p": 0.328
+    },
+    "oil_fAnimal/solid fats": {
+      "or": 1.8283,
+      "lo": 1.2001,
+      "hi": 2.7853,
+      "p": 0.005
+    },
+    "oil_fOther or none": {
+      "or": 1.2562,
+      "lo": 0.8675,
+      "hi": 1.8193,
+      "p": 0.2273
+    },
+    "pa_fInactive": {
+      "or": 1.2492,
+      "lo": 0.9878,
+      "hi": 1.5798,
+      "p": 0.0632
+    },
+    "prov_fCopperbelt": {
+      "or": 1.1348,
+      "lo": 0.6536,
+      "hi": 1.9701,
+      "p": 0.6533
+    },
+    "prov_fEastern": {
+      "or": 1.3573,
+      "lo": 0.773,
+      "hi": 2.3832,
+      "p": 0.2876
+    },
+    "prov_fLuapula": {
+      "or": 1.492,
+      "lo": 0.7742,
+      "hi": 2.8756,
+      "p": 0.232
+    },
+    "prov_fLusaka": {
+      "or": 1.5574,
+      "lo": 0.8891,
+      "hi": 2.7282,
+      "p": 0.1214
+    },
+    "prov_fMuchinga": {
+      "or": 1.872,
+      "lo": 0.9867,
+      "hi": 3.5518,
+      "p": 0.055
+    },
+    "prov_fNorth-Western": {
+      "or": 1.4022,
+      "lo": 0.6884,
+      "hi": 2.856,
+      "p": 0.3517
+    },
+    "prov_fNorthern": {
+      "or": 1.1827,
+      "lo": 0.5992,
+      "hi": 2.3342,
+      "p": 0.6286
+    },
+    "prov_fSouthern": {
+      "or": 1.4308,
+      "lo": 0.8172,
+      "hi": 2.5052,
+      "p": 0.21
+    },
+    "prov_fWestern": {
+      "or": 0.7407,
+      "lo": 0.3675,
+      "hi": 1.4928,
+      "p": 0.4011
+    },
+    "resid_fUrban": {
+      "or": 1.1524,
+      "lo": 0.8543,
+      "hi": 1.5547,
+      "p": 0.353
+    },
+    "salt_fAlways": {
+      "or": 0.6938,
+      "lo": 0.504,
+      "hi": 0.955,
+      "p": 0.0249
+    },
+    "salt_fOften": {
+      "or": 0.901,
+      "lo": 0.5843,
+      "hi": 1.3895,
+      "p": 0.6373
+    },
+    "salt_fRarely": {
+      "or": 0.9288,
+      "lo": 0.6626,
+      "hi": 1.3018,
+      "p": 0.668
+    },
+    "salt_fSometimes": {
+      "or": 0.7379,
+      "lo": 0.54,
+      "hi": 1.0083,
+      "p": 0.0564
+    },
+    "sex_fWomen": {
+      "or": 0.6114,
+      "lo": 0.486,
+      "hi": 0.7693,
+      "p": 0
+    },
+    "smk_fYes": {
+      "or": 0.8828,
+      "lo": 0.6142,
+      "hi": 1.269,
+      "p": 0.5009
+    },
+    "waist_c": {
+      "or": 1.0205,
+      "lo": 1.0082,
+      "hi": 1.033,
+      "p": 0.001
+    }
+  },
+  "glmm_II_or": {
+    "(Intercept)": {
+      "or": 0.1111,
+      "lo": 0.0663,
+      "hi": 0.1861,
+      "p": 0
+    },
+    "prov_fCopperbelt": {
+      "or": 1.3795,
+      "lo": 0.7796,
+      "hi": 2.441,
+      "p": 0.2691
+    },
+    "prov_fEastern": {
+      "or": 1.7826,
+      "lo": 0.9978,
+      "hi": 3.1849,
+      "p": 0.0509
+    },
+    "prov_fLuapula": {
+      "or": 1.9643,
+      "lo": 1.0007,
+      "hi": 3.8558,
+      "p": 0.0498
+    },
+    "prov_fLusaka": {
+      "or": 2.1507,
+      "lo": 1.2101,
+      "hi": 3.8224,
+      "p": 0.0091
+    },
+    "prov_fMuchinga": {
+      "or": 2.3241,
+      "lo": 1.2088,
+      "hi": 4.4685,
+      "p": 0.0115
+    },
+    "prov_fNorth-Western": {
+      "or": 1.4009,
+      "lo": 0.6222,
+      "hi": 3.1542,
+      "p": 0.4156
+    },
+    "prov_fNorthern": {
+      "or": 2.4262,
+      "lo": 1.2815,
+      "hi": 4.5934,
+      "p": 0.0065
+    },
+    "prov_fSouthern": {
+      "or": 2.1659,
+      "lo": 1.2191,
+      "hi": 3.8482,
+      "p": 0.0084
+    },
+    "prov_fWestern": {
+      "or": 0.9133,
+      "lo": 0.436,
+      "hi": 1.913,
+      "p": 0.81
+    },
+    "resid_fUrban": {
+      "or": 1.318,
+      "lo": 0.9925,
+      "hi": 1.7503,
+      "p": 0.0564
+    }
+  },
+  "glmm_I_or": {
+    "(Intercept)": {
+      "or": 0.2046,
+      "lo": 0.1152,
+      "hi": 0.3635,
+      "p": 0
+    },
+    "age_grp30–44": {
+      "or": 1.5869,
+      "lo": 1.2196,
+      "hi": 2.0649,
+      "p": 0.0006
+    },
+    "age_grp45–59": {
+      "or": 2.1793,
+      "lo": 1.5858,
+      "hi": 2.9948,
+      "p": 0
+    },
+    "age_grp60–69": {
+      "or": 4.4081,
+      "lo": 2.8813,
+      "hi": 6.744,
+      "p": 0
+    },
+    "alc_fYes": {
+      "or": 0.9521,
+      "lo": 0.7425,
+      "hi": 1.2209,
+      "p": 0.6987
+    },
+    "bmi_fObese": {
+      "or": 1.5935,
+      "lo": 1.0292,
+      "hi": 2.4672,
+      "p": 0.0367
+    },
+    "bmi_fOverweight": {
+      "or": 1.4304,
+      "lo": 1.0726,
+      "hi": 1.9075,
+      "p": 0.0148
+    },
+    "bmi_fUnderweight": {
+      "or": 1.0202,
+      "lo": 0.6631,
+      "hi": 1.5696,
+      "p": 0.9276
+    },
+    "chol_fYes": {
+      "or": 1.4831,
+      "lo": 1.0498,
+      "hi": 2.0952,
+      "p": 0.0254
+    },
+    "dm_fDiabetes (HbA1c ≥7%)": {
+      "or": 2.1616,
+      "lo": 1.5429,
+      "hi": 3.0284,
+      "p": 0
+    },
+    "edu_fNo primary": {
+      "or": 0.8451,
+      "lo": 0.5676,
+      "hi": 1.2584,
+      "p": 0.4075
+    },
+    "edu_fPrimary": {
+      "or": 0.7815,
+      "lo": 0.5238,
+      "hi": 1.166,
+      "p": 0.2272
+    },
+    "edu_fSecondary": {
+      "or": 0.8965,
+      "lo": 0.6205,
+      "hi": 1.2953,
+      "p": 0.5607
+    },
+    "fv_f<5 servings/day": {
+      "or": 0.8084,
+      "lo": 0.5717,
+      "hi": 1.1433,
+      "p": 0.2292
+    },
+    "fv_fNot reported": {
+      "or": 0.9312,
+      "lo": 0.6391,
+      "hi": 1.3566,
+      "p": 0.7102
+    },
+    "marital_fFormerly married": {
+      "or": 1.2556,
+      "lo": 0.9299,
+      "hi": 1.6955,
+      "p": 0.1374
+    },
+    "marital_fSingle": {
+      "or": 1.1137,
+      "lo": 0.8346,
+      "hi": 1.4861,
+      "p": 0.4643
+    },
+    "occ_fStudent/homemaker": {
+      "or": 0.9121,
+      "lo": 0.653,
+      "hi": 1.2742,
+      "p": 0.5897
+    },
+    "occ_fUnemployed": {
+      "or": 1.2462,
+      "lo": 0.9917,
+      "hi": 1.566,
+      "p": 0.059
+    },
+    "oil_fAnimal/solid fats": {
+      "or": 1.7851,
+      "lo": 1.2646,
+      "hi": 2.5199,
+      "p": 0.001
+    },
+    "oil_fOther or none": {
+      "or": 1.1563,
+      "lo": 0.8106,
+      "hi": 1.6494,
+      "p": 0.4229
+    },
+    "pa_fInactive": {
+      "or": 1.3016,
+      "lo": 1.0421,
+      "hi": 1.6257,
+      "p": 0.0201
+    },
+    "salt_fAlways": {
+      "or": 0.7199,
+      "lo": 0.5297,
+      "hi": 0.9785,
+      "p": 0.0359
+    },
+    "salt_fOften": {
+      "or": 0.9156,
+      "lo": 0.5967,
+      "hi": 1.4051,
+      "p": 0.6867
+    },
+    "salt_fRarely": {
+      "or": 0.9239,
+      "lo": 0.6606,
+      "hi": 1.2922,
+      "p": 0.6439
+    },
+    "salt_fSometimes": {
+      "or": 0.7242,
+      "lo": 0.5327,
+      "hi": 0.9846,
+      "p": 0.0395
+    },
+    "sex_fWomen": {
+      "or": 0.6125,
+      "lo": 0.4873,
+      "hi": 0.7699,
+      "p": 0
+    },
+    "smk_fYes": {
+      "or": 0.889,
+      "lo": 0.6201,
+      "hi": 1.2745,
+      "p": 0.5219
+    },
+    "waist_c": {
+      "or": 1.0221,
+      "lo": 1.0098,
+      "hi": 1.0345,
+      "p": 0.0004
+    }
+  },
+  "glm_sens": {
+    "logLik": -1403.1880183207,
+    "AIC": 2884.37603664139,
+    "BIC": 3120.26631764448,
+    "mcfadden_r2": 0.141345478431793,
+    "lr_chisq": 461.965264952125,
+    "lr_df": 38,
+    "lr_p": 2.87520439225e-74
+  },
+  "svyglm_or": {
+    "(Intercept)": {
+      "or": 0.152,
+      "lo": 0.0735,
+      "hi": 0.3146,
+      "p": 0
+    },
+    "age_grp30–44": {
+      "or": 1.5775,
+      "lo": 1.1617,
+      "hi": 2.1421,
+      "p": 0.0038
+    },
+    "age_grp45–59": {
+      "or": 2.439,
+      "lo": 1.6677,
+      "hi": 3.5671,
+      "p": 0
+    },
+    "age_grp60–69": {
+      "or": 5.5429,
+      "lo": 3.5701,
+      "hi": 8.606,
+      "p": 0
+    },
+    "alc_fYes": {
+      "or": 1.0184,
+      "lo": 0.749,
+      "hi": 1.3848,
+      "p": 0.9074
+    },
+    "bmi_fObese": {
+      "or": 1.6424,
+      "lo": 1.0164,
+      "hi": 2.654,
+      "p": 0.0436
+    },
+    "bmi_fOverweight": {
+      "or": 1.4767,
+      "lo": 1.0746,
+      "hi": 2.0292,
+      "p": 0.0168
+    },
+    "bmi_fUnderweight": {
+      "or": 1.0292,
+      "lo": 0.5577,
+      "hi": 1.8995,
+      "p": 0.9266
+    },
+    "chol_fYes": {
+      "or": 1.435,
+      "lo": 0.9537,
+      "hi": 2.1594,
+      "p": 0.0842
+    },
+    "dm_fDiabetes (HbA1c ≥7%)": {
+      "or": 1.8034,
+      "lo": 1.2399,
+      "hi": 2.623,
+      "p": 0.0022
+    },
+    "edu_fNo primary": {
+      "or": 0.8815,
+      "lo": 0.5725,
+      "hi": 1.3573,
+      "p": 0.5673
+    },
+    "edu_fPrimary": {
+      "or": 0.7875,
+      "lo": 0.526,
+      "hi": 1.1789,
+      "p": 0.2467
+    },
+    "edu_fSecondary": {
+      "or": 0.8641,
+      "lo": 0.5726,
+      "hi": 1.304,
+      "p": 0.487
+    },
+    "fv_f<5 servings/day": {
+      "or": 0.8178,
+      "lo": 0.5483,
+      "hi": 1.2196,
+      "p": 0.3247
+    },
+    "fv_fNot reported": {
+      "or": 0.9609,
+      "lo": 0.6114,
+      "hi": 1.5104,
+      "p": 0.863
+    },
+    "marital_fFormerly married": {
+      "or": 1.2707,
+      "lo": 0.956,
+      "hi": 1.6888,
+      "p": 0.0999
+    },
+    "marital_fSingle": {
+      "or": 1.1855,
+      "lo": 0.8028,
+      "hi": 1.7505,
+      "p": 0.3929
+    },
+    "occ_fStudent/homemaker": {
+      "or": 0.8804,
+      "lo": 0.5839,
+      "hi": 1.3274,
+      "p": 0.5435
+    },
+    "occ_fUnemployed": {
+      "or": 1.0769,
+      "lo": 0.7896,
+      "hi": 1.4686,
+      "p": 0.6401
+    },
+    "oil_fAnimal/solid fats": {
+      "or": 1.6985,
+      "lo": 1.0089,
+      "hi": 2.8593,
+      "p": 0.0471
+    },
+    "oil_fOther or none": {
+      "or": 1.2095,
+      "lo": 0.8108,
+      "hi": 1.8043,
+      "p": 0.3519
+    },
+    "pa_fInactive": {
+      "or": 1.2329,
+      "lo": 0.9234,
+      "hi": 1.646,
+      "p": 0.1567
+    },
+    "prov_fCopperbelt": {
+      "or": 1.1623,
+      "lo": 0.7398,
+      "hi": 1.826,
+      "p": 0.5146
+    },
+    "prov_fEastern": {
+      "or": 1.3966,
+      "lo": 0.8666,
+      "hi": 2.2506,
+      "p": 0.1711
+    },
+    "prov_fLuapula": {
+      "or": 1.4021,
+      "lo": 0.8087,
+      "hi": 2.4308,
+      "p": 0.2296
+    },
+    "prov_fLusaka": {
+      "or": 1.545,
+      "lo": 0.983,
+      "hi": 2.4283,
+      "p": 0.0603
+    },
+    "prov_fMuchinga": {
+      "or": 1.8771,
+      "lo": 1.1369,
+      "hi": 3.0992,
+      "p": 0.0144
+    },
+    "prov_fNorth-Western": {
+      "or": 1.4844,
+      "lo": 0.873,
+      "hi": 2.5239,
+      "p": 0.1457
+    },
+    "prov_fNorthern": {
+      "or": 1.1455,
+      "lo": 0.6027,
+      "hi": 2.177,
+      "p": 0.6787
+    },
+    "prov_fSouthern": {
+      "or": 1.4896,
+      "lo": 0.9859,
+      "hi": 2.2508,
+      "p": 0.0594
+    },
+    "prov_fWestern": {
+      "or": 0.8113,
+      "lo": 0.3879,
+      "hi": 1.6971,
+      "p": 0.5791
+    },
+    "resid_fUrban": {
+      "or": 1.1339,
+      "lo": 0.8379,
+      "hi": 1.5346,
+      "p": 0.4162
+    },
+    "salt_fAlways": {
+      "or": 0.6915,
+      "lo": 0.4679,
+      "hi": 1.0219,
+      "p": 0.0651
+    },
+    "salt_fOften": {
+      "or": 0.9181,
+      "lo": 0.5378,
+      "hi": 1.5674,
+      "p": 0.7544
+    },
+    "salt_fRarely": {
+      "or": 0.922,
+      "lo": 0.6007,
+      "hi": 1.4151,
+      "p": 0.7105
+    },
+    "salt_fSometimes": {
+      "or": 0.7414,
+      "lo": 0.5161,
+      "hi": 1.0651,
+      "p": 0.1065
+    },
+    "sex_fWomen": {
+      "or": 0.6433,
+      "lo": 0.4801,
+      "hi": 0.8619,
+      "p": 0.0034
+    },
+    "smk_fYes": {
+      "or": 0.8491,
+      "lo": 0.5358,
+      "hi": 1.3453,
+      "p": 0.4865
+    },
+    "waist_c": {
+      "or": 1.0199,
+      "lo": 1.0054,
+      "hi": 1.0346,
+      "p": 0.0072
+    }
+  },
+  "glm_or": {
+    "(Intercept)": {
+      "or": 0.1358,
+      "lo": 0.0664,
+      "hi": 0.278,
+      "p": 0
+    },
+    "age_grp30–44": {
+      "or": 1.5484,
+      "lo": 1.1758,
+      "hi": 2.039,
+      "p": 0.0018
+    },
+    "age_grp45–59": {
+      "or": 2.9107,
+      "lo": 2.1491,
+      "hi": 3.9422,
+      "p": 0
+    },
+    "age_grp60–69": {
+      "or": 7.4828,
+      "lo": 5.2385,
+      "hi": 10.6887,
+      "p": 0
+    },
+    "alc_fYes": {
+      "or": 1.0616,
+      "lo": 0.8282,
+      "hi": 1.3609,
+      "p": 0.6369
+    },
+    "bmi_fObese": {
+      "or": 2.1752,
+      "lo": 1.4509,
+      "hi": 3.261,
+      "p": 0.0002
+    },
+    "bmi_fOverweight": {
+      "or": 1.8427,
+      "lo": 1.406,
+      "hi": 2.4151,
+      "p": 0
+    },
+    "bmi_fUnderweight": {
+      "or": 0.9433,
+      "lo": 0.6206,
+      "hi": 1.4338,
+      "p": 0.7848
+    },
+    "chol_fYes": {
+      "or": 1.3244,
+      "lo": 0.9731,
+      "hi": 1.8026,
+      "p": 0.074
+    },
+    "dm_fDiabetes (HbA1c ≥7%)": {
+      "or": 1.5902,
+      "lo": 1.1597,
+      "hi": 2.1805,
+      "p": 0.004
+    },
+    "edu_fNo primary": {
+      "or": 0.9256,
+      "lo": 0.6241,
+      "hi": 1.3726,
+      "p": 0.7004
+    },
+    "edu_fPrimary": {
+      "or": 0.8928,
+      "lo": 0.6015,
+      "hi": 1.3251,
+      "p": 0.5735
+    },
+    "edu_fSecondary": {
+      "or": 0.7965,
+      "lo": 0.5485,
+      "hi": 1.1565,
+      "p": 0.2318
+    },
+    "fv_f<5 servings/day": {
+      "or": 0.8645,
+      "lo": 0.6225,
+      "hi": 1.2006,
+      "p": 0.3849
+    },
+    "fv_fNot reported": {
+      "or": 1.0195,
+      "lo": 0.705,
+      "hi": 1.4744,
+      "p": 0.9183
+    },
+    "marital_fFormerly married": {
+      "or": 1.2643,
+      "lo": 0.9836,
+      "hi": 1.625,
+      "p": 0.0671
+    },
+    "marital_fSingle": {
+      "or": 1.3445,
+      "lo": 0.9955,
+      "hi": 1.8158,
+      "p": 0.0535
+    },
+    "occ_fStudent/homemaker": {
+      "or": 0.7384,
+      "lo": 0.5204,
+      "hi": 1.0476,
+      "p": 0.0892
+    },
+    "occ_fUnemployed": {
+      "or": 1.0387,
+      "lo": 0.8278,
+      "hi": 1.3034,
+      "p": 0.7429
+    },
+    "oil_fAnimal/solid fats": {
+      "or": 1.1805,
+      "lo": 0.7797,
+      "hi": 1.7874,
+      "p": 0.433
+    },
+    "oil_fOther or none": {
+      "or": 1.1066,
+      "lo": 0.8041,
+      "hi": 1.5229,
+      "p": 0.5341
+    },
+    "pa_fInactive": {
+      "or": 1.2327,
+      "lo": 0.9823,
+      "hi": 1.547,
+      "p": 0.0709
+    },
+    "prov_fCopperbelt": {
+      "or": 1.0214,
+      "lo": 0.63,
+      "hi": 1.656,
+      "p": 0.9314
+    },
+    "prov_fEastern": {
+      "or": 1.0606,
+      "lo": 0.6546,
+      "hi": 1.7184,
+      "p": 0.8113
+    },
+    "prov_fLuapula": {
+      "or": 1.1872,
+      "lo": 0.6917,
+      "hi": 2.0375,
+      "p": 0.5336
+    },
+    "prov_fLusaka": {
+      "or": 1.2073,
+      "lo": 0.7387,
+      "hi": 1.9732,
+      "p": 0.4522
+    },
+    "prov_fMuchinga": {
+      "or": 1.3939,
+      "lo": 0.8257,
+      "hi": 2.353,
+      "p": 0.2138
+    },
+    "prov_fNorth-Western": {
+      "or": 1.2326,
+      "lo": 0.7191,
+      "hi": 2.1129,
+      "p": 0.4469
+    },
+    "prov_fNorthern": {
+      "or": 0.9344,
+      "lo": 0.5084,
+      "hi": 1.7174,
+      "p": 0.8271
+    },
+    "prov_fSouthern": {
+      "or": 1.3037,
+      "lo": 0.8122,
+      "hi": 2.0925,
+      "p": 0.2719
+    },
+    "prov_fWestern": {
+      "or": 0.6641,
+      "lo": 0.371,
+      "hi": 1.189,
+      "p": 0.1684
+    },
+    "resid_fUrban": {
+      "or": 1.0743,
+      "lo": 0.8307,
+      "hi": 1.3893,
+      "p": 0.5851
+    },
+    "salt_fAlways": {
+      "or": 0.8829,
+      "lo": 0.6425,
+      "hi": 1.2131,
+      "p": 0.4423
+    },
+    "salt_fOften": {
+      "or": 0.9863,
+      "lo": 0.6458,
+      "hi": 1.5062,
+      "p": 0.949
+    },
+    "salt_fRarely": {
+      "or": 1.0644,
+      "lo": 0.7638,
+      "hi": 1.4832,
+      "p": 0.7126
+    },
+    "salt_fSometimes": {
+      "or": 0.8935,
+      "lo": 0.6614,
+      "hi": 1.2071,
+      "p": 0.4632
+    },
+    "sex_fWomen": {
+      "or": 0.6559,
+      "lo": 0.5233,
+      "hi": 0.8222,
+      "p": 0.0003
+    },
+    "smk_fYes": {
+      "or": 0.7821,
+      "lo": 0.54,
+      "hi": 1.1326,
+      "p": 0.1932
+    },
+    "waist_c": {
+      "or": 1.0169,
+      "lo": 1.0059,
+      "hi": 1.028,
+      "p": 0.0025
+    }
+  },
+  "marital_or": {
+    "Adjusted for age | Formerly married": {
+      "or.Estimate": 1.131,
+      "lo.Estimate": 0.879,
+      "hi.Estimate": 1.455,
+      "p.Pr...t..": 0.339
+    },
+    "Adjusted for age | Single": {
+      "or.Estimate": 1.052,
+      "lo.Estimate": 0.729,
+      "hi.Estimate": 1.517,
+      "p.Pr...t..": 0.786
+    },
+    "Adjusted for age and sex | Formerly married": {
+      "or.Estimate": 1.214,
+      "lo.Estimate": 0.925,
+      "hi.Estimate": 1.593,
+      "p.Pr...t..": 0.162
+    },
+    "Adjusted for age and sex | Single": {
+      "or.Estimate": 1.045,
+      "lo.Estimate": 0.724,
+      "hi.Estimate": 1.51,
+      "p.Pr...t..": 0.814
+    },
+    "Crude | Formerly married": {
+      "or.Estimate": 1.468,
+      "lo.Estimate": 1.127,
+      "hi.Estimate": 1.912,
+      "p.Pr...t..": 0.005
+    },
+    "Crude | Single": {
+      "or.Estimate": 0.625,
+      "lo.Estimate": 0.458,
+      "hi.Estimate": 0.853,
+      "p.Pr...t..": 0.003
+    },
+    "Fully adjusted (survey logistic) | Formerly married": {
+      "or.Estimate": 1.271,
+      "lo.Estimate": 0.956,
+      "hi.Estimate": 1.689,
+      "p.Pr...t..": 0.1
+    },
+    "Fully adjusted (survey logistic) | Single": {
+      "or.Estimate": 1.185,
+      "lo.Estimate": 0.803,
+      "hi.Estimate": 1.751,
+      "p.Pr...t..": 0.393
+    }
+  },
+  "marital_age_dist": {
+    "Married/cohabiting": {
+      "18-29": 31.1,
+      "30-44": 46.6,
+      "45-69": 22.3
+    },
+    "Single": {
+      "18-29": 86,
+      "30-44": 11.3,
+      "45-69": 2.7
+    },
+    "Formerly married": {
+      "18-29": 21.6,
+      "30-44": 35.2,
+      "45-69": 43.2
+    }
+  },
+  "n_spatial": 4141,
+  "n_duplicate_coordinates": 2,
+  "moran_individual": {
+    "k": 8,
+    "I": 0.0148389240550257,
+    "expected": -0.000241545893719807,
+    "var": 5.43005610157125e-05,
+    "z": 2.04650456271783,
+    "p": 0.0203533770079826,
+    "n": 4141,
+    "components": 278
+  },
+  "moran_psu": {
+    "k5": {
+      "k": 5,
+      "I": 0.0799882664172077,
+      "z": 2.63575372072302,
+      "p": 0.00419753189116395,
+      "n_psu": 340
+    },
+    "k10": {
+      "k": 10,
+      "I": 0.0754726296801472,
+      "z": 3.51139872927725,
+      "p": 0.000222877631583455,
+      "n_psu": 340
+    }
+  },
+  "lisa_counts": {
+    "High-High (hot spot)": 85,
+    "High-Low": 0,
+    "Low-High": 245,
+    "Low-Low (cold spot)": 0,
+    "Not significant": 3811
+  },
+  "lisa_psu_counts": {
+    "High-High (hot spot)": 12,
+    "High-Low": 1,
+    "Low-High": 5,
+    "Low-Low (cold spot)": 6,
+    "Not significant": 316
+  },
+  "spatial_exclusions": {
+    "n_excluded": 7,
+    "reason": "missing or invalid GPS coordinates",
+    "missing_lat_lon": 7
+  },
+  "lisa_psu_by_province": {
+    "Central": {
+      "High-High (hot spot)": 1,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 34
+    },
+    "Copperbelt": {
+      "High-High (hot spot)": 0,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 40
+    },
+    "Eastern": {
+      "High-High (hot spot)": 0,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 40
+    },
+    "Luapula": {
+      "High-High (hot spot)": 0,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 30
+    },
+    "Lusaka": {
+      "High-High (hot spot)": 6,
+      "High-Low": 0,
+      "Low-High": 2,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 40
+    },
+    "Muchinga": {
+      "High-High (hot spot)": 1,
+      "High-Low": 0,
+      "Low-High": 1,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 24
+    },
+    "North-Western": {
+      "High-High (hot spot)": 0,
+      "High-Low": 1,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 1,
+      "Not significant": 23
+    },
+    "Northern": {
+      "High-High (hot spot)": 0,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 27
+    },
+    "Southern": {
+      "High-High (hot spot)": 4,
+      "High-Low": 0,
+      "Low-High": 2,
+      "Low-Low (cold spot)": 0,
+      "Not significant": 38
+    },
+    "Western": {
+      "High-High (hot spot)": 0,
+      "High-Low": 0,
+      "Low-High": 0,
+      "Low-Low (cold spot)": 5,
+      "Not significant": 20
+    }
+  }
+}
